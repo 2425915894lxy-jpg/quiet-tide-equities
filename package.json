@@ -1,0 +1,14 @@
+{
+  "name": "quiet-tide-equities",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Low-variance US equities paper-trading bot for predicted.gg (make.fun predicted-stocks-week-01).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test "test/*.test.mjs"",
+    "bot": "node bot/bot.mjs",
+    "bind": "node bot/bind.mjs"
+  },
+  "engines": { "node": ">=22.18" }
+}

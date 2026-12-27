@@ -1,0 +1,4 @@
+.env
+*.state.json
+quiet-tide-state.json
+node_modules/
